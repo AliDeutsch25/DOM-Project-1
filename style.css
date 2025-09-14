@@ -1,0 +1,15 @@
+ body {font-family: Arial, sans-serif; max-width: 800px; margin: 30px auto; padding: 20px;}
+    h1 {font-size: 1.5rem; margin-bottom: 20px;}
+    .cart {border: 1px solid #ddd; border-radius: 10px; overflow: hidden;}
+    .item {display: grid; grid-template-columns: 1fr 120px 120px 50px; align-items: center; gap: 10px; padding: 15px; border-bottom: 1px solid #eee;}
+    .item:last-child {border-bottom: none;}
+    .meta .name {font-weight: bold;}
+    .meta .price {color: #666; font-size: 0.9rem;}
+    .qty-controls {display: flex; align-items: center; gap: 6px;}
+    .qty-controls button {width: 32px; height: 32px; border: 1px solid #ccc; border-radius: 6px; background: #fafafa; cursor: pointer; font-size: 18px;}
+    .qty {min-width: 30px; text-align: center; font-weight: 600;}
+    .line-total {text-align: right; font-weight: 700;}
+    .actions {display: flex; justify-content: center; align-items: center; gap: 8px;}
+    .delete-btn, .like-btn {cursor: pointer; border: none; background: none; font-size: 20px;}
+    .like-btn.liked {color: red;}
+    .summary {padding: 15px; text-align: right; font-size: 1.2rem; font-weight: bold;}
